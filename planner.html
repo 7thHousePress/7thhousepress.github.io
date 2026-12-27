@@ -9,7 +9,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Dawning+of+a+New+Day&family=Imbue:opsz,wght@10..100,400;10..100,600&family=Pirata+One&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--k:#0c0c10;--w:#fff;--b:#2346f0;--ice:#bff0f2;--hot:#ff6a4d;--soft:#c9cad6}
+:root{color-scheme:dark;--k:#1b2138;--w:#fff;--b:#6249a3;--ice:#ADDBED;--hot:#ADDBED;--soft:#CCD1D9}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--k);color:var(--w);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1{font:400 clamp(42px,7vw,68px)/1 "Pirata One",serif;margin:0}
@@ -18,7 +18,7 @@ h3{font:600 25px/1.15 Imbue,serif;margin:0 0 6px}
 p{margin:0;max-width:62ch}
 .band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
 button,input,select{font:600 16px Figtree,system-ui,sans-serif;min-height:48px;border-radius:8px;border:0;padding:0 14px}
-button{cursor:pointer;background:var(--hot);color:#1a0905}
+button{cursor:pointer;background:var(--hot);color:#1b2138}
 :focus-visible{outline:3px solid var(--w);outline-offset:3px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -34,7 +34,7 @@ header a{color:inherit;text-decoration:none}
 .art{width:100%;display:block;border-radius:12px}
 form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 label{display:grid;gap:5px;font-weight:600;font-size:15px}
-input,select{width:100%;background:#fff;color:#0c0c10;color-scheme:light}
+input,select{width:100%;background:#fff;color:#1b2138;color-scheme:light}
 .step{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:6px}
 .step button{padding:0;font-size:24px;background:var(--k);color:#fff}.step input{text-align:center;padding:0}
 @media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{aspect-ratio:5/4;object-fit:cover}.hero .pic{order:-1}}
@@ -43,23 +43,23 @@ input,select{width:100%;background:#fff;color:#0c0c10;color-scheme:light}
 <main>
 <section class="band hero"><div class="in">
 <div><h1>Plan an Aquarius party</h1>
-<p>Tell us who it's for. The whole plan below changes with your answers.</p>
+<p>Pick a party from <em>Hosted by the Stars</em> and tell us who it's for. The plan below changes with your answers.</p>
 <form id="f">
 <label>Birthday person<input id="who" placeholder="Their name" maxlength="30" autocomplete="off"></label>
 <label>Party date<input id="day" type="date" value="2027-01-30"></label>
 <label for="guests">Guests<span class="step"><button type="button" data-d="-1" aria-label="One fewer guest">−</button><input id="guests" type="number" min="2" max="60" value="10" inputmode="numeric"><button type="button" data-d="1" aria-label="One more guest">+</button></span></label>
-<label>Style<select id="vibe"><option value="cozy">Cozy night in</option><option value="dinner" selected>Dinner party</option><option value="bash">Big bash</option></select></label>
+<label>Party<select id="vibe"><option value="galaxy" selected>Galaxy Night</option><option value="potluck">Potluck with a Purpose</option><option value="disco">Retro-Future Disco</option></select></label>
 <label>Food<select id="food"><option value="any">Anything goes</option><option value="veg">Vegetarian</option></select></label>
-<label>Drink<select id="drink"><option value="yes">Cocktail</option><option value="no">Alcohol-free</option></select></label>
+<label>Drink<select id="drink"><option value="no">Alcohol-free</option><option value="yes">With gin or vodka</option></select></label>
 </form></div>
 <div class="pic"><svg class="art" viewBox="0 0 480 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A water jug pouring a bright stream into a cocktail glass under the stars">
-<rect width="480" height="480" fill="#0c0c10"/>
-<circle cx="350" cy="120" r="150" fill="#1a2470"/><circle cx="350" cy="120" r="78" fill="#fff"/><circle cx="322" cy="106" r="70" fill="#1a2470"/>
+<rect width="480" height="480" fill="#242B47"/>
+<circle cx="350" cy="120" r="150" fill="#33406e"/><circle cx="350" cy="120" r="78" fill="#fff"/><circle cx="322" cy="106" r="70" fill="#33406e"/>
 <g fill="#fff"><path id="s" d="M60 250l5 15 15 5-15 5-5 15-5-15-15-5 15-5z"/><use href="#s" x="150" y="-215"/><use href="#s" x="385" y="40"/><use href="#s" x="20" y="120"/><circle cx="120" cy="330" r="3"/><circle cx="250" cy="60" r="3"/><circle cx="440" cy="230" r="3"/><circle cx="395" cy="370" r="3"/></g>
-<path d="M0 420q60-30 120 0t120 0 120 0 120 0v60H0z" fill="#2346f0"/><path d="M0 446q60-26 120 0t120 0 120 0 120 0v34H0z" fill="#14b8c4"/>
+<path d="M0 420q60-30 120 0t120 0 120 0 120 0v60H0z" fill="#2E85A8"/><path d="M0 446q60-26 120 0t120 0 120 0 120 0v34H0z" fill="#ADDBED"/>
 <path d="M228 176C292 176 286 232 286 306h-26c0-64 0-98-40-104z" fill="#5fe0e6"/><path d="M228 176c56 4 50 60 50 130h-8c0-70 0-112-46-122z" fill="#fff"/>
-<g transform="rotate(38 130 140)"><path d="M96 34h72l-10 30c44 24 60 62 46 104-10 32-34 50-72 50s-62-18-72-50C46 126 62 88 106 64z" fill="#ff6a4d"/><path d="M168 34l-10 30c44 24 60 62 46 104-10 32-34 50-72 50 40-30 44-110 10-154l8-30z" fill="#d8432d"/><rect x="88" y="24" width="88" height="16" rx="8" fill="#ffd9c9"/><path d="M58 128q74 26 148 0" fill="none" stroke="#ffd9c9" stroke-width="12"/><path d="M92 62C40 50 14 92 52 122" fill="none" stroke="#ff6a4d" stroke-width="15" stroke-linecap="round"/></g>
-<path d="M180 296h184c0 58-38 88-92 88s-92-30-92-88z" fill="#e9fbfc"/><path d="M190 310h164c-4 42-36 62-82 62s-78-20-82-62z" fill="#2346f0"/><path d="M272 372c46 0 78-20 82-62h-40c0 32-16 52-42 62z" fill="#1732b8"/><path d="M190 310h164q-40 14-82 0t-82 0z" fill="#5fe0e6"/>
+<g transform="rotate(38 130 140)"><path d="M96 34h72l-10 30c44 24 60 62 46 104-10 32-34 50-72 50s-62-18-72-50C46 126 62 88 106 64z" fill="#856BBF"/><path d="M168 34l-10 30c44 24 60 62 46 104-10 32-34 50-72 50 40-30 44-110 10-154l8-30z" fill="#5f469c"/><rect x="88" y="24" width="88" height="16" rx="8" fill="#CCD1D9"/><path d="M58 128q74 26 148 0" fill="none" stroke="#CCD1D9" stroke-width="12"/><path d="M92 62C40 50 14 92 52 122" fill="none" stroke="#856BBF" stroke-width="15" stroke-linecap="round"/></g>
+<path d="M180 296h184c0 58-38 88-92 88s-92-30-92-88z" fill="#e9fbfc"/><path d="M190 310h164c-4 42-36 62-82 62s-78-20-82-62z" fill="#2b4fc4"/><path d="M272 372c46 0 78-20 82-62h-40c0 32-16 52-42 62z" fill="#8a3fb5"/><path d="M190 310h164q-40 14-82 0t-82 0z" fill="#5fe0e6"/>
 <path d="M266 382h12v58h-12z" fill="#e9fbfc"/><ellipse cx="272" cy="444" rx="50" ry="9" fill="#e9fbfc"/>
 <circle cx="352" cy="298" r="30" fill="#ffd84d"/><circle cx="352" cy="298" r="23" fill="#fff3b8"/><path d="M352 276v44M330 298h44M337 283l30 30M367 283l-30 30" stroke="#ffd84d" stroke-width="4"/>
 </svg></div>
@@ -76,17 +76,17 @@ input,select{width:100%;background:#fff;color:#0c0c10;color-scheme:light}
 <section class="band theme"><div class="in"><div><p class="hand" id="for"></p><h2 id="tname"></h2><p id="tdesc"></p></div><div class="sw" id="sw" aria-label="Party colors"></div></div></section>
 
 <style>
-.menu{background:#fff;color:#0c0c10}
+.menu{background:#fff;color:#1b2138}
 .menu ul{list-style:none;margin:0;padding:0}
-.menu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:18px 0;border-top:2px solid #0c0c10}
-.menu li b{font:600 25px/1.15 Imbue,serif;color:var(--b);text-align:right;max-width:9em}
+.menu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:18px 0;border-top:2px solid #1b2138}
+.menu li b{font:600 25px/1.15 Imbue,serif;color:#1f6b89;text-align:right;max-width:9em}
 </style>
 <section class="band menu"><div class="in"><h2 id="mh"></h2><ul id="menu"></ul></div></section>
 
 <style>
-.dr{background:var(--ice);color:#0c0c10}
+.dr{background:var(--ice);color:#1b2138}
 .dr .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
-.dr dl{margin:0;display:grid;gap:10px}.dr dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #0c0c1055;padding-bottom:8px}.dr dd{margin:0;font-weight:600;text-align:right}
+.dr dl{margin:0;display:grid;gap:10px}.dr dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #1b213855;padding-bottom:8px}.dr dd{margin:0;font-weight:600;text-align:right}
 @media(max-width:640px){.dr .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band dr"><div class="in"><div><h2 id="dn"></h2><p id="dd"></p></div><dl id="dl"></dl></div></section>
@@ -100,34 +100,36 @@ input,select{width:100%;background:#fff;color:#0c0c10;color-scheme:light}
 <style>
 .inv{background:var(--b)}.inv blockquote{margin:0 0 22px;font:400 clamp(25px,3.6vw,34px)/1.3 Imbue,serif;max-width:32em}
 .shop{border-top:0}.s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.s div{border-top:2px solid #fff;padding-top:16px}.s p{color:var(--soft)}.s small{display:block;margin-top:14px;font-size:16px;font-weight:600;color:var(--ice)}.s a{display:inline-block;margin:14px 10px 0 0;padding:11px 18px;border-radius:8px;background:var(--hot);color:#1a0905;font-weight:600;text-decoration:none}
+.s div{border-top:2px solid #fff;padding-top:16px}.s p{color:var(--soft)}.s small{display:block;margin-top:14px;font-size:16px;font-weight:600;color:var(--ice)}.s a{display:inline-block;margin:14px 10px 0 0;padding:11px 18px;border-radius:8px;background:var(--hot);color:#1b2138;font-weight:600;text-decoration:none}
 .note{margin-top:32px;font-size:15px;color:var(--soft)}
 @media(max-width:640px){.s{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band inv"><div class="in"><h2>Your invitation</h2><blockquote id="inv"></blockquote><button id="copy">Copy the whole plan</button> <span id="ok" role="status"></span></div></section>
 <section class="band shop"><div class="in"><h2>Make it easier</h2><div class="s">
-<div><h3>Aquarius party kit</h3><p>Printable invitations, menu, signs, food labels, and a game that match this plan.</p><small>Coming soon to Etsy</small></div>
+<div><h3>Aquarius party kit</h3><p>Printables for your Aquarius party, ready to print at home.</p><small>Coming soon to Etsy</small></div>
 <div><h3>Aquarius 2027 journal</h3><p>Affirmations, weekly horoscopes, and moon pages. An easy birthday gift.</p><a href="https://www.amazon.com/dp/B0HXZPX2L6" target="_blank" rel="noopener">See it on Amazon</a></div>
-<div><h3>Hosted by the Stars</h3><p>The zodiac hosting book, for planning every other sign's party too.</p><a href="https://www.amazon.com/dp/B0HXX1T3JF" target="_blank" rel="noopener">Paperback</a><a href="https://www.amazon.com/dp/B0HXX6N6BL" target="_blank" rel="noopener">Hardcover</a></div>
-</div><p class="note">Amounts are estimates, so adjust for your crowd and check for food allergies. Please serve alcohol only to guests of legal drinking age. &copy; 2026 Seventh House Press</p></div></section>
+<div><h3>Hosted by the Stars</h3><p>The Aquarius recipes from this plan, plus complete parties for the other 11 signs.</p><a href="https://www.amazon.com/dp/B0HXX1T3JF" target="_blank" rel="noopener">Paperback</a><a href="https://www.amazon.com/dp/B0HXX6N6BL" target="_blank" rel="noopener">Hardcover</a></div>
+</div><p class="note">Amounts are estimates, so adjust for your crowd. Ask about allergies first: the menu includes shellfish, soy, sesame, peanuts, dairy, and wheat. Please serve alcohol only to guests of legal drinking age. &copy; 2026 Seventh House Press</p></div></section>
 </main>
 <script>
 {
 const $=i=>document.getElementById(i),E=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
-const T={cozy:['The Midnight Observatory','Dim lamps, floor pillows, and a dark room full of paper stars. Aquarius loves good talk more than small talk, so keep the seating in one big circle.'],
-dinner:['Dinner in the Year 3000','A silver and blue table with mismatched glasses, a question card at each plate, and no assigned roles. Aquarius rules the future, so make it feel a little strange.'],
-bash:['The Electric Flood','Blue light, metallic streamers hung like falling water, and one playlist that everyone adds to. Aquarius is happiest when all of their friend groups meet.']};
-const C=[['Electric blue','#2346f0','#fff'],['Aqua','#5fe0e6','#0c0c10'],['Silver','#cfd3dc','#0c0c10'],['Ink','#23232e','#fff'],['Coral','#ff6a4d','#0c0c10']];
+const T={galaxy:['Galaxy Night','A space-age party with star projections, color-changing drinks, and a build-your-own hand roll bar. Skip the seating chart and let the night go in unexpected directions.','Wear metallics, neon, or anything space-age.'],
+potluck:['Potluck with a Purpose','Everyone brings a dish, and the night raises money or supplies for a cause your Aquarius cares about. Set out a donation jar with a card about the cause.','Come as you are and bring a dish to share.'],
+disco:['Retro-Future Disco','A disco ball, a dance floor, and outfits that mix the 1970s with the year 3000. Push the furniture back and keep the snacks easy to grab.','Wear disco, sequins, or something from the future.']};
+const C=[['Electric teal','#2E85A8','#fff'],['Ice blue','#ADDBED','#1b2138'],['Violet','#856BBF','#fff'],['Silver','#CCD1D9','#1b2138'],['Midnight','#242B47','#fff']];
+const B=()=>'Recipe in Hosted by the Stars.';
 // name, note, amount per guest, unit, vegetarian [name, note]
-const M={cozy:[['Constellation snack board','Cheese, crackers, olives, and blueberries laid out in star shapes.',3,'oz of cheese'],['Tomato soup shooters','Serve warm in small cups with a grilled cheese square on top.',2,'small cups'],['Bacon-wrapped dates','Bake until crisp and serve on a silver tray.',3,'dates',['Goat cheese dates','Stuff with goat cheese and top with a toasted pecan.']],['Blue moon cookies','Sugar cookies with swirled blue icing.',2,'cookies']],
-dinner:[['Whipped feta with blueberries','Spoon onto a blue plate with honey and toasted bread.',3,'toasts'],['Lemon herb chicken','Roast boneless thighs on sheet pans so you stay out of the kitchen.',2,'thighs',['Lemon herb cauliflower steaks','Roast thick slices until golden and finish with tahini.',1,'steaks']],['Silver potatoes','Roast baby potatoes in foil with garlic and dill.',5,'potatoes'],['Galaxy pavlova','Mini meringues with cream, blackberries, and edible silver stars.',1,'mini pavlovas']],
-bash:[['Build-your-own taco bar','Aquarius hates being told what to eat. Set out chicken and let guests choose.',3,'tacos',['Build-your-own taco bar','Aquarius hates being told what to eat. Set out black beans and roasted peppers.']],['Shooting star skewers','Tomato, mozzarella, and star-cut cucumber.',2,'skewers'],['Lightning popcorn','Drizzle with blue candy melts and add flaky salt.',2,'cups'],['Water bearer cupcakes','Blue buttercream with a wave piped on top.',1.5,'cupcakes']]};
-// ounces per drink
-const D={yes:['Water Bearer Fizz','Stir everything except the soda in a pitcher and chill. Add the soda and ice just before serving. Garnish with a lemon wheel.',[['Gin',1.5],['Blue curaçao',.5],['Lemon juice',.75],['Simple syrup',.5],['Soda water',3]]],
-no:['Water Bearer Cooler','Stir the lemonade and syrup in a pitcher and chill. Add the sparkling water and ice just before serving. Garnish with a lemon wheel.',[['Lemonade',3],['Blueberry syrup',.75],['Sparkling water',3]]]};
-const G=[['Future headlines','Everyone writes a headline about the birthday person from 2050. Read them aloud and guess who wrote each one.'],['Unpopular opinions','Take turns sharing a harmless hot take. The room votes, and the most outnumbered person wins.'],['Two truths and a prediction','Share two true things and one prediction for your year. Everyone guesses which is which.'],['Pass the pitcher','Pass a jug while music plays. When it stops, whoever holds it pulls out a question to answer.'],['Invent it','Teams get a bag of random kitchen items and five minutes to pitch a new invention.'],['Find your star twin','Guests hunt for someone who shares their element: fire, earth, air, or water.']];
+const M={galaxy:[['Build-your-own sushi hand rolls','Set out rice, nori, and fillings so everyone can roll their own. '+B(),5,'rolls',['Veggie sushi hand rolls','Set out avocado, cucumber, carrots, mango, and baked tofu. '+B()]],['Smashed cucumber sesame salad','Cool, crunchy, and a little spicy. '+B(),.375,'cucumbers'],['Crispy tofu and veggie rainbow bowls','Line up the toppings from red to purple. '+B(),1,'bowls'],['Galaxy chocolate bark','Swirled with color and stars. Make it up to a week ahead. '+B(),3,'pieces']],
+potluck:[['Mains from guests','Ask for a few that are filling without meat.',.25,'dishes'],['Sides and salads from guests','Bring the smashed cucumber sesame salad yourself. '+B(),.3,'dishes'],['Desserts from guests','Add a tray of galaxy chocolate bark. '+B(),.2,'desserts'],['Dish cards','Have each guest write what it is and what it contains.',1,'cards']],
+disco:[['Mini hand rolls','Easy to eat on the dance floor. '+B(),3,'rolls',['Mini veggie hand rolls','Easy to eat on the dance floor. '+B()]],['Retro popcorn cups','Toss with butter, salt, and star sprinkles.',2,'cups'],['Fondue skewers','Bread, apple, and broccoli with a pot of melted cheese.',4,'skewers'],['Galaxy chocolate bark','Pile it on a mirrored tray under the disco ball. '+B(),3,'pieces']]};
+// ounces per glass; a number under 0 means tablespoons per glass
+const L=[['Butterfly pea flowers',-.25],['Hot water',4],['Simple syrup',.75],['Fresh lemon juice',1],['Sparkling water',2]];
+const how='Steep the flowers in the hot water for 10 minutes, strain, stir in the syrup, and chill. Pour over ice and top with sparkling water. Let each guest add the lemon juice and watch blue turn violet.';
+const D={no:['Color-Changing Galaxy Lemonade',how,L],yes:['Color-Changing Galaxy Lemonade',how+' For guests 21 and over, add 1 ½ oz of gin or vodka to each glass before the lemon.',[...L,['Gin or vodka',1.5]]]};
+const G=[['Invention pitches','Every guest pitches a wild invention in 60 seconds. Vote on the one most likely to change the world.'],['A cause corner','Set up a station to write letters, pack care kits, or donate to a cause.'],['Stargazing','Head outside with a planetarium app and look for Uranus and Saturn, the planets linked to Aquarius.'],['A swap meet','Everyone brings a book, a plant, or a piece of clothing to trade.'],['Future headlines','Write a headline about the birthday person from the year 3000. Read them aloud and guess who wrote each one.'],['Find your star twin','Guests hunt for someone who shares their element: fire, earth, air, or water.']];
 let off=0,plan='';
-const cups=o=>{if(o<8)return +o.toFixed(2)+' oz';const q=Math.ceil(o/2),w=Math.floor(q/4),f=['','¼','½','¾'][q%4];return w+(f&&' '+f)+(q===4?' cup':' cups')};
+const cups=o=>{if(o<0)return +(-o).toFixed(1)+' tbsp';if(o<8)return +o.toFixed(2)+' oz';const q=Math.ceil(o/2),w=Math.floor(q/4),f=['','¼','½','¾'][q%4];return w+(f&&' '+f)+(q===4?' cup':' cups')};
 function draw(){
  const n=Math.min(60,Math.max(2,Math.round(+$('guests').value)||2)),v=$('vibe').value,who=$('who').value.trim()||'the birthday star',veg=$('food').value==='veg',[y,m,d]=$('day').value.split('-').map(Number);
  const date=y?new Date(y,m-1,d).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):'a date to be announced';
@@ -139,7 +141,7 @@ function draw(){
  $('dl').replaceChildren(...ing.map(([a,o])=>{const r=E('div','');r.append(E('dt',a),E('dd',cups(o*k)));return r}));
  const gs=[0,1,2].map(i=>G[(off+i)%G.length]);
  $('games').replaceChildren(...gs.map(([a,b])=>{const r=E('div','');r.append(E('h3',a),E('p',b));return r}));
- const inv='You\'re invited to '+T[v][0]+', a birthday party for '+who+'. Join us on '+date+'. Bring your strangest idea and wear something blue or silver.';
+ const inv='You\'re invited to '+T[v][0]+', a birthday party for '+who+'. Join us on '+date+'. '+T[v][2];
  $('inv').textContent=inv;
  plan=[T[v][0]+' for '+who,date+', '+n+' guests','',T[v][1],'','Colors: '+C.map(c=>c[0]).join(', '),'','MENU',...items.map(i=>i[0]+': '+i[2]),'',dn.toUpperCase()+' ('+k+' drinks)',...ing.map(i=>i[0]+': '+cups(i[1]*k)),dd,'','GAMES',...gs.map(g=>g[0]+': '+g[1]),'','INVITATION',inv,'','Planned with Seventh House Press, seventhhousepress.net'].join('\n');
  $('ok').textContent='';
