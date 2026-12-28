@@ -44,6 +44,7 @@
   h2 { font-size:clamp(44px,5.5vw,72px); margin:10px 0 18px; color:var(--navy); }
   .feature p { max-width:34em; }
   .feature > * { min-width:0; }
+  .feature > img { width:100%; max-width:440px; height:auto; justify-self:center; }
   .about .feature img { width:100%; max-width:380px; justify-self:center; }
   .about h2 { font-size:clamp(40px,4.4vw,60px); overflow-wrap:break-word; }
   .list { margin:20px 0 0; list-style:none; }
@@ -76,7 +77,7 @@
     .grid { grid-template-columns:repeat(3,1fr); }
     section { padding:64px 0; }
   }
-  @media (max-width:600px) { nav { display:none; } .brand { font-size:24px; } }
+  @media (max-width:600px) { .feature > img, .about .feature img { max-width:260px; margin:0 auto; } nav { display:none; } .brand { font-size:24px; } }
 </style>
 </head>
 <body>
